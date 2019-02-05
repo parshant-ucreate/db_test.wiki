@@ -24,8 +24,8 @@ UDS is a platform to manage **Postgresql** services e.g ( manage users, database
        >
             cd {project-directory}        
 
- - **Install the dependencies**    
- >
+   - **Install the dependencies**    
+       >
            composer install
   
 
