@@ -2,7 +2,7 @@
 
  - 512 Mb RAM ( minimum )
  - PHP ( >= 7.1.3  )
- - [Postgress](## postgress)
+ - [Postgress](#postgress)
  - [crontab]()
  - [PG-badger]()
 
