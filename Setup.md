@@ -1,13 +1,5 @@
 # U-create Database Services ( UDS )
 
-UDS is a platform to manage **Postgresql** services e.g ( manage users, database).
-
-## About Project
-
-- Language: PHP ( >= 7.1.3)
-- Framework: Laravel ( >= 5.7 )
-- Database: PostgreSql
-
 ## How to install project on local
   
     Open CLI and run following commands to set up at local:
