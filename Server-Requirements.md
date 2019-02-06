@@ -40,3 +40,6 @@ pgBadger is a PostgreSQL log analyzer built for speed with fully detailed report
 To install and setup pgBadger follow the following link.
 
 http://pgbadger.darold.net/#download
+
+After installing the pgbadger you have to make some changes in postgresql.conf file located at 
+/etc/postgresql/{postgresql version}/main/ postgresql.conf
