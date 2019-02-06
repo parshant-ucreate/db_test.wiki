@@ -2,7 +2,7 @@
 
  - 512 Mb RAM ( minimum )
  - [PHP](#php) ( >= 7.1.3  )
- - [Postgress](#postgress)
+ - [PostgreSQL](#postgresql)
  - [Crontab](#crontab)
  - [pgBadger](#pgbadger)
 
@@ -12,7 +12,7 @@ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used open so
 
 Download it from the official PHP resource: [Click here](https://www.php.net)
 
-## Postgress
+## PostgreSQL
 
 PostgreSQL is a powerful, open source object-relational database system with over 30 years of active development that has earned it a strong reputation for reliability, feature robustness, and performance.
 
