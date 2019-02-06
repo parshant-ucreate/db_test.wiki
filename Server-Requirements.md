@@ -1,23 +1,42 @@
 ## Server Requirements
 
  - 512 Mb RAM ( minimum )
- - PHP ( >= 7.1.3  )
+ - [PHP](#php) ( >= 7.1.3  )
  - [Postgress](#postgress)
  - [Crontab](#crontab)
- - [PG-badger]()
+ - [pgBadger](#pgbadger)
+
+## PHP
+
+PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used open source general-purpose scripting language that is especially suited for web development and can be embedded into HTML.
+
+Download it from the official PHP resource: [Click here](www.php.net)
 
 ## Postgress
-To install and setup the Postgres check the Official documentation of Postgres to learn more about. 
 
-https://www.postgresql.org/docs/10/index.html
+PostgreSQL is a powerful, open source object-relational database system with over 30 years of active development that has earned it a strong reputation for reliability, feature robustness, and performance.
+
+There is a wealth of information to be found describing how to [install](https://www.postgresql.org/download/) and [use](https://www.postgresql.org/docs/manuals/) PostgreSQL through the [official documentation](https://www.postgresql.org/docs/10/index.html). The PostgreSQL community provides many helpful places to become familiar with the technology, discover how it works, and find career opportunities. 
 
 ## Crontab
+
+Cron is a system daemon used to execute desired tasks (in the background) at designated times. 
+
+A crontab file is a simple text file containing a list of commands meant to be run at specified times. It is edited using the crontab command. The commands in the crontab file (and their run times) are checked by the cron daemon, which executes them in the system background.
+
 To install and setup crontab follow the following link.
  
 https://help.ubuntu.com/community/CronHowto
 
-http://pgbadger.darold.net/#download
+After setup the crontab just add the following commands in crontab.
 
-After setup the crontab just add following command to crontab.
-
+* * * * * /usr/bin/php7.3 /var/www/html/db_test/artisan schedule:run 1>> /dev/null 2>&1
+* * * * * /usr/bin/pgbadger --prefix '%t [%p]: [%l-1] user=%u,db=%d,app=%a,client=%h ' /var/log/postgresql/postgresql-10-main.log  -o /var/www/html/ab.html >/dev/null 2>&1
   
+## pgBadger
+
+pgBadger is a PostgreSQL log analyzer built for speed with fully detailed reports and professional rendering. It outperforms any other PostgreSQL log analyzer. 
+
+To install and setup pgBadger follow the following link.
+
+http://pgbadger.darold.net/#download
