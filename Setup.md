@@ -1,5 +1,3 @@
-# U-create Database Services ( UDS )
-
 ## How to install project on local
   
     Open CLI and run following commands to set up at local:
@@ -22,7 +20,7 @@
   
 
 ## Database installation
-- **How to install postgresql ( Ubuntu )**
+- **How to install PostgreSQL ( Ubuntu )**
     >
         sudo apt-get install postgresql postgresql-contrib
 - **Which UI being used to connect to DB**
@@ -32,7 +30,7 @@
     >
          1. login to pgsql
           sudo psql -h localhost -U postgres    
-           2. create database {database_name};
+         2. create database {database_name};
 
 ## Post Installation steps
  - **Run database migrations**
@@ -45,7 +43,7 @@
         The APP will be running on localhost:8000 now
 
 ## Environment Variables 
- Some of configuration are managed by **env variables** so to use the application some of the required env variables are: 
+ Some of the configurations are managed by **env variables** so to use the application some of the required env variables are: 
  >
     AWS_ACCESS_KEY_ID=123456
     AWS_SECRET_ACCESS_KEY=123456
