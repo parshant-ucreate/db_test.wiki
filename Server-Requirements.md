@@ -1,7 +1,7 @@
 ## Server Requirements
 
  - 512 Mb RAM ( minimum )
- - [PHP](#php) ( >= 7.1.3  )
+ - [PHP](#php) ( 7.3 )
  - [PostgreSQL](#postgresql)
  - [Crontab](#crontab)
  - [pgBadger](#pgbadger)
