@@ -43,3 +43,14 @@
     >
         php artisan serve
         The APP will be running on localhost:8000 now
+
+## Environment Variables 
+ Some of configuration are managed by **env variables** so to use the application some of the required env variables are: 
+ >
+    AWS_ACCESS_KEY_ID=123456
+    AWS_SECRET_ACCESS_KEY=123456
+    AWS_DEFAULT_REGION=region
+    AWS_BUCKET=bucket_name
+    BUCKET_URL=https://s3.{region}.amazonaws.com/{bucket_name}/
+    DATABASE_LOGS_DIRECTORY='/var/log/postgresql/'
+    BACKUP_DEFAULT_TIME = 0 # in minutes
